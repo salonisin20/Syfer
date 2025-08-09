@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syfer - AI Voice Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="icon" href="/static/ai.png" type="image/png">
+</head>
+<body>
+    <!-- Header with logo -->
+    <div class="header">
+        <img src="/static/ai.png" alt="Syfer Logo" class="header-logo">
+        <h1 class="header-title">Syfer</h1>
+    </div>
+
+    <div class="status-indicator" id="statusIndicator">Connecting...</div>
+    
+    <div class="container">
+        <!-- Avatar with enhanced styling -->
+        <div class="avatar-container">
+            <img src="/static/ai.png" alt="Syfer AI Assistant" class="avatar" id="avatar">
+            <div class="avatar-glow" id="avatarGlow"></div>
+        </div>
+        
+        <h1>I'm Syfer, Your AI Assistant</h1>
+        <p class="subtitle">Ask me anything or give me a command!</p>
+        
+        <div class="controls">
+            <!-- Enhanced voice button -->
+            <button id="voiceBtn" class="voice-btn">
+                <span class="mic-icon">🎤</span>
+                <span class="btn-text">Ask Me</span>
+                <div class="pulse-ring" id="pulseRing"></div>
+            </button>
+
+            <!-- Stop button -->
+            <button id="stopBtn" class="stop-btn" style="display: none;">
+                <span class="stop-icon">⏹️</span>
+                <span class="stop-text">Stop</span>
+            </button>
+            
+            <div class="voice-toggle-container">
+                <label class="toggle-switch">
+                    <input type="checkbox" id="voiceToggle" checked>
+                    <span class="slider"></span>
+                </label>
+                <span class="toggle-label">🔊 Voice Response</span>
+            </div>
+            
+            <div class="text-input-container">
+                <input type="text" id="textInput" placeholder="Or type your message here..." autocomplete="off">
+                <button id="sendBtn" class="send-btn">Send</button>
+            </div>
+        </div>
+        
+        <div class="response-container">
+            <div class="response-header">
+                <img src="/static/ai.png" alt="Syfer" class="response-avatar">
+                <span class="response-label">Syfer:</span>
+            </div>
+            <div id="responseText">Ready to assist you! Try saying "Play Shape of You" or "Open Calculator"</div>
+        </div>
+    </div>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
+
+
+
+
